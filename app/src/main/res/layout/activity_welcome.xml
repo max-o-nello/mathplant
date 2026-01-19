@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:background="#FFFFFF"
+    android:padding="24dp">
+
+    <ImageView
+        android:id="@+id/appLogoWelcome"
+        android:layout_width="150dp"
+        android:layout_height="150dp"
+        android:src="@drawable/app_logo"
+        android:layout_marginBottom="30dp"
+        android:contentDescription="Мудрый Фикус"/>
+
+    <TextView
+        android:id="@+id/welcomeText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Привет, ковбой! Меня зовут Мудрый Фикус. Теперь я твой проводник в чарующий мир математики!"
+        android:textSize="18sp"
+        android:textAlignment="center"
+        android:lineSpacingExtra="4dp"
+        android:layout_marginBottom="50dp"
+        android:paddingHorizontal="20dp"/>
+
+    <LinearLayout
+        android:id="@+id/buttonsLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal">
+
+        <Button
+            android:id="@+id/btnBeginner"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Я только начинаю свой путь"
+            android:textSize="16sp"
+            android:backgroundTint="#4CAF50"
+            android:textColor="#FFFFFF"
+            android:padding="16dp"
+            android:layout_marginBottom="12dp"
+            android:layout_marginHorizontal="32dp"/>
+
+        <Button
+            android:id="@+id/btnAmateur"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Нет, я математик-любитель"
+            android:textSize="16sp"
+            android:backgroundTint="#FFC107"
+            android:textColor="#000000"
+            android:padding="16dp"
+            android:layout_marginBottom="12dp"
+            android:layout_marginHorizontal="32dp"/>
+
+        <Button
+            android:id="@+id/btnPro"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Зови меня убийца тестов"
+            android:textSize="16sp"
+            android:backgroundTint="#F44336"
+            android:textColor="#FFFFFF"
+            android:padding="16dp"
+            android:layout_marginHorizontal="32dp"/>
+
+    </LinearLayout>
+
+</LinearLayout>

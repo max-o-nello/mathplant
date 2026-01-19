@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:padding="24dp">
+
+        <TextView
+            android:id="@+id/tvQuestionNumber"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Классический режим"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#2196F3"
+            android:layout_marginBottom="10dp"/>
+
+        <TextView
+            android:id="@+id/tvQuestion"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text=""
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textAlignment="center"
+            android:padding="30dp"
+            android:background="#F5F5F5"
+            android:layout_marginBottom="30dp"
+            android:layout_marginHorizontal="8dp"
+            android:gravity="center"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Ваш ответ:"
+            android:textSize="16sp"
+            android:layout_marginBottom="8dp"
+            android:layout_gravity="center"/>
+
+        <EditText
+            android:id="@+id/etAnswer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="numberDecimal|numberSigned"
+            android:hint="Введите число или дробь"
+            android:textSize="18sp"
+            android:padding="14dp"
+            android:background="@drawable/edittext_border"
+            android:layout_marginBottom="20dp"
+            android:layout_marginHorizontal="32dp"
+            android:gravity="center"/>
+
+        <Button
+            android:id="@+id/btnSubmit"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Ответить"
+            android:textSize="18sp"
+            android:backgroundTint="#2196F3"
+            android:textColor="#FFFFFF"
+            android:padding="16dp"
+            android:layout_marginBottom="20dp"
+            android:layout_marginHorizontal="32dp"/>
+
+        <Button
+            android:id="@+id/btnSolution"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Показать решение"
+            android:textSize="16sp"
+            android:backgroundTint="#9C27B0"
+            android:textColor="#FFFFFF"
+            android:padding="12dp"
+            android:visibility="gone"
+            android:layout_marginBottom="20dp"
+            android:layout_marginHorizontal="32dp"/>
+
+        <TextView
+            android:id="@+id/tvResult"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text=""
+            android:textSize="16sp"
+            android:textAlignment="center"
+            android:lineSpacingExtra="4dp"
+            android:padding="20dp"
+            android:background="#F5F5F5"
+            android:layout_marginBottom="20dp"
+            android:visibility="gone"
+            android:layout_marginHorizontal="16dp"/>
+
+        <Button
+            android:id="@+id/btnNext"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Вернуться"
+            android:textSize="18sp"
+            android:backgroundTint="#4CAF50"
+            android:textColor="#FFFFFF"
+            android:padding="16dp"
+            android:visibility="gone"
+            android:layout_marginHorizontal="32dp"/>
+
+    </LinearLayout>
+</ScrollView>
